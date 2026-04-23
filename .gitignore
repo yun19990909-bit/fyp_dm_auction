@@ -1,0 +1,31 @@
+# Flutter & Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+*.log
+*.pubspec.lock
+
+# Android
+android/.gradle/
+android/build/
+android/local.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Podfile.lock
+
+# 大檔案排除
+firebase.exe
+*.exe
+an-auction-app/
+.firebase/
+.firebaserc
+
+# 其他
+.DS_Store
+.vscode/
+.idea/

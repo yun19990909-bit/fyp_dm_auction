@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "352794756821",
+    "project_id": "fyp-auction-project",
+    "storage_bucket": "fyp-auction-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:352794756821:android:273b8a36502f665f75445c",
+        "android_client_info": {
+          "package_name": "com.example.dark_market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARY2ngwb8frl4L1ipsAgY5p1Lmf0Of7uY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
